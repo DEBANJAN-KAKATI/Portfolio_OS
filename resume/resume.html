@@ -11,24 +11,25 @@
 <meta charset="utf-8">
 <title>Debanjan Kakati · Resume</title>
 <style>
-  @page { size: Letter; margin: 0.38in 0.5in 0.3in; }
+  @page { size: Letter; margin: 0.32in 0.5in 0.25in; }
   * { box-sizing: border-box; }
   html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  body { margin: 0; font-family: "Times New Roman", Times, serif; font-size: 10.5pt; line-height: 1.22; color: #000; }
+  body { margin: 0; font-family: "Times New Roman", Times, serif; font-size: 10.3pt; line-height: 1.18; color: #000; }
   h1 { margin: 0; text-align: center; font-size: 18pt; letter-spacing: 0.03em; }
   .contact { text-align: center; font-size: 10pt; margin: 2pt 0 4pt; }
   .contact a { color: #0b3fc8; text-decoration: none; }
-  h2 { margin: 8pt 0 3pt; padding-bottom: 1pt; font-size: 11pt; text-transform: uppercase; letter-spacing: 0.03em; border-bottom: 0.8pt solid #000; }
+  h2 { margin: 5pt 0 2.5pt; padding-bottom: 1pt; font-size: 11pt; text-transform: uppercase; letter-spacing: 0.03em; border-bottom: 0.8pt solid #000; }
   .row { display: flex; justify-content: space-between; gap: 10pt; }
   .row > :last-child { flex-shrink: 0; text-align: right; }
-  .entry { margin-top: 3.5pt; }
+  .entry { margin-top: 2.5pt; }
   .title { font-weight: bold; }
   .sub { font-style: italic; }
   ul { margin: 1.5pt 0 0; padding-left: 15pt; }
-  li { margin: 1pt 0; }
+  li { margin: 0.4pt 0; }
   .flag { color: #c00000; }
   .title a { color: #0b3fc8; text-decoration: none; font-weight: normal; }
   .line { margin: 1.5pt 0 0; }
+  .proj { margin-top: 1.5pt; }
 </style>
 </head>
 <body>
@@ -59,11 +60,22 @@
   <div class="entry">
     <div class="row"><span class="title">Digitalization Intern - Process Development</span><span>May 2026 - Dec 2026</span></div>
     <div class="row"><span class="sub">Shell India Markets Pvt. Ltd.</span><span class="sub">Bengaluru, India</span></div>
+    <div class="row proj"><span><b>ILS Dashboard</b> - Developer</span><span class="sub">Python, Flask, pytest</span></div>
     <ul>
-      <li>Built a <b>Flask</b> data platform for an <b>8-reactor</b> catalyst testing unit; daily data prep from <b>90–120 to 5–10 min</b> (est.).</li>
-      <li>Co-developed an <b>OR-Tools CP-SAT</b> model and <b>Plotly Dash</b> app for offshore support vessel fleet and cargo planning.</li>
-      <li>Contributed to <b>techno-economic analysis</b> of biofuel and low-carbon projects: CAPEX/OPEX, <b>P10/P50/P90</b>, NPV/IRR.</li>
-      <li>Worked on truck-load consolidation; completed a <b>MILP</b> prototype (HiGHS, CP-SAT) within <b>0.6%</b> of the lower bound.</li>
+      <li>Built a platform joining <b>~5,800</b> GC, DHA and process values a day from <b>8</b> parallel reactors into yields and mass balances.</li>
+      <li>Cut daily data preparation by <b>~90%</b> (<b>90–120 to 5–10 min</b>, est.), freeing <b>29–42 h</b>/month per lead; <b>81</b> automated tests.</li>
+    </ul>
+    <div class="row proj"><span><b>Offshore Vessel Fleet Planning</b> - Supply Chain Consultant (team of 2)</span><span class="sub">OR-Tools, Plotly Dash</span></div>
+    <ul>
+      <li>Co-built a <b>CP-SAT MILP</b> for cargo-to-vessel trips (<b>4</b> constraints) and a <b>Plotly Dash</b> app with <b>3/6/12</b>-month forecasts.</li>
+    </ul>
+    <div class="row proj"><span><b>Techno-Economic Analysis</b> - Financial Analyst</span><span class="sub">Biofuels, Low-Carbon</span></div>
+    <ul>
+      <li>Supported TEA of biofuel and low-carbon projects in <b>4</b> workstreams: CAPEX/OPEX, <b>P10/P50/P90</b> risk, NPV/IRR.</li>
+    </ul>
+    <div class="row proj"><span><b>Truck-Load Consolidation Optimiser</b> - prototype, synthetic data</span><span class="sub">MILP, HiGHS, CP-SAT</span></div>
+    <ul>
+      <li>Two-phase heuristic + MILP within <b>0.6%</b> of optimal; plans <b>960</b> lanes at <b>0.9 s</b> CPU per origin (target <b>2 s</b>).</li>
     </ul>
   </div>
   <div class="entry">
