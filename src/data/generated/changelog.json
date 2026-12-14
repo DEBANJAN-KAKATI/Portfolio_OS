@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "id": "sync_20261214113811",
+      "date": "2026-12-14T11:38:11.827Z",
+      "title": "Sync: 1 updated",
+      "added": [],
+      "updated": [
+        {
+          "id": "proj_gh_portfolio_os",
+          "title": "Portfolio OS",
+          "section": "projects"
+        }
+      ],
+      "removed": [],
+      "sources": [
+        "vault",
+        "github"
+      ]
+    },
+    {
       "id": "sync_20261214112514",
       "date": "2026-12-14T11:25:14.399Z",
       "title": "Sync: 5 updated",
