@@ -1,6 +1,45 @@
 {
   "entries": [
     {
+      "id": "sync_20261214111133",
+      "date": "2026-12-14T11:11:33.991Z",
+      "title": "Sync: 3 new projects, 2 updated",
+      "added": [
+        {
+          "id": "proj_shell_osv",
+          "title": "Offshore Support Vessel Fleet & Cargo Planning",
+          "section": "projects"
+        },
+        {
+          "id": "proj_shell_tea",
+          "title": "Techno-Economic Analysis & Commercial De-risking of Low-Carbon Technologies",
+          "section": "projects"
+        },
+        {
+          "id": "proj_shell_shipment",
+          "title": "Truck-Load Consolidation Optimiser",
+          "section": "projects"
+        }
+      ],
+      "updated": [
+        {
+          "id": "proj_shell_hte",
+          "title": "ILS Dashboard — HTE Catalyst Testing Data Platform",
+          "section": "projects"
+        },
+        {
+          "id": "exp_shell",
+          "title": "Digitalization Intern — Process Development @ Shell India Markets Pvt. Ltd.",
+          "section": "experiences"
+        }
+      ],
+      "removed": [],
+      "sources": [
+        "vault",
+        "github"
+      ]
+    },
+    {
       "id": "sync_20261031210814",
       "date": "2026-10-31T21:08:14.317Z",
       "title": "Sync: 2 updated, 2 other items added",

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-10-31T21:08:14.317Z",
+    "generatedAt": "2026-12-14T11:11:33.991Z",
     "sample": false,
     "sources": {
       "vault": {
@@ -219,15 +219,22 @@
           "repos": 0
         },
         {
-          "name": "Node.js",
+          "name": "Flask",
           "usage": 58,
           "usageSource": "vault",
           "bytes": null,
           "repos": 0
         },
         {
-          "name": "Electron",
+          "name": "Node.js",
           "usage": 52,
+          "usageSource": "vault",
+          "bytes": null,
+          "repos": 0
+        },
+        {
+          "name": "Electron",
+          "usage": 46,
           "usageSource": "vault",
           "bytes": null,
           "repos": 0
@@ -241,21 +248,21 @@
         },
         {
           "name": "RESTful APIs",
-          "usage": 40,
-          "usageSource": "vault",
-          "bytes": null,
-          "repos": 0
-        },
-        {
-          "name": "LangGraph",
           "usage": 34,
           "usageSource": "vault",
           "bytes": null,
           "repos": 0
         },
         {
-          "name": "LangChain",
+          "name": "LangGraph",
           "usage": 28,
+          "usageSource": "vault",
+          "bytes": null,
+          "repos": 0
+        },
+        {
+          "name": "LangChain",
+          "usage": 22,
           "usageSource": "vault",
           "bytes": null,
           "repos": 0
@@ -311,6 +318,20 @@
         {
           "name": "DCF / 3-Statement Valuation",
           "usage": 34,
+          "usageSource": "vault",
+          "bytes": null,
+          "repos": 0
+        },
+        {
+          "name": "Techno-Economic Analysis",
+          "usage": 28,
+          "usageSource": "vault",
+          "bytes": null,
+          "repos": 0
+        },
+        {
+          "name": "P10/P50/P90 Cost Estimation",
+          "usage": 22,
           "usageSource": "vault",
           "bytes": null,
           "repos": 0
@@ -523,36 +544,85 @@
           "repos": 0
         }
       ]
+    },
+    {
+      "category": "operations_research",
+      "label": "Operations Research",
+      "skills": [
+        {
+          "name": "MILP",
+          "usage": 70,
+          "usageSource": "vault",
+          "bytes": null,
+          "repos": 0
+        },
+        {
+          "name": "OR-Tools CP-SAT",
+          "usage": 64,
+          "usageSource": "vault",
+          "bytes": null,
+          "repos": 0
+        },
+        {
+          "name": "HiGHS",
+          "usage": 58,
+          "usageSource": "vault",
+          "bytes": null,
+          "repos": 0
+        },
+        {
+          "name": "Large-Neighbourhood Search",
+          "usage": 52,
+          "usageSource": "vault",
+          "bytes": null,
+          "repos": 0
+        },
+        {
+          "name": "Plotly Dash",
+          "usage": 46,
+          "usageSource": "vault",
+          "bytes": null,
+          "repos": 0
+        }
+      ]
     }
   ],
   "experiences": [
     {
       "id": "exp_shell",
-      "role": "Digitalization Intern — Innovation & Learning Solutions (ILS)",
+      "role": "Digitalization Intern — Process Development",
       "company": "Shell India Markets Pvt. Ltd.",
       "duration": "May 2026 – Dec 2026",
       "location": "Bengaluru, India",
       "tags": [
         "chemical",
         "full_stack",
-        "ai_ml",
-        "product"
+        "product",
+        "finance"
       ],
       "bullets": {
         "1": [
-          "Architected an end-to-end digital transformation platform for an 8-parallel-reactor High-Throughput Experimentation (HTE) catalyst testing unit, reducing campaign data assembly time from ~10 days to real-time."
+          "Built the <b>ILS Dashboard</b>, a <b>Flask</b> data platform for an <b>8-reactor</b> high-throughput catalyst testing unit that joins GC/DHA results, process data and run plans; estimated to cut daily data preparation from <b>90–120 min to 5–10 min</b>, with <b>81</b> automated tests."
         ],
         "2": [
-          "Architected an end-to-end digital transformation platform for an 8-parallel-reactor High-Throughput Experimentation (HTE) catalyst testing unit, reducing campaign data assembly time from ~10 days to real-time.",
-          "Built automated data pipelines ingesting online Gas Chromatography (GC) analysis and SCADA telemetry, engineering mass balance closure engines (GC mol% to mass, density, and flow rates)."
+          "Built the <b>ILS Dashboard</b>, a <b>Flask</b> data platform for an <b>8-reactor</b> high-throughput catalyst testing unit that joins GC/DHA results, process data and run plans; estimated to cut daily data preparation from <b>90–120 min to 5–10 min</b>, with <b>81</b> automated tests.",
+          "Co-developed a <b>MILP</b> model in <b>OR-Tools CP-SAT</b> and a <b>Plotly Dash</b> planning app for offshore support vessel (OSV) fleet and cargo planning, supporting fleet contracting decisions."
         ],
         "3": [
-          "Architected an end-to-end digital transformation platform for an 8-parallel-reactor High-Throughput Experimentation (HTE) catalyst testing unit, reducing campaign data assembly time from ~10 days to real-time.",
-          "Built automated data pipelines ingesting online Gas Chromatography (GC) analysis and SCADA telemetry, engineering mass balance closure engines (GC mol% to mass, density, and flow rates).",
-          "Developed the DHA Octane Data Merger &amp; Extraction Platform batch-processing raw analyser reports, automating RON/MON extraction and C1–C15 carbon number matrix breakdown across 8 reactors."
+          "Built the <b>ILS Dashboard</b>, a <b>Flask</b> data platform for an <b>8-reactor</b> high-throughput catalyst testing unit that joins GC/DHA results, process data and run plans; estimated to cut daily data preparation from <b>90–120 min to 5–10 min</b>, with <b>81</b> automated tests.",
+          "Co-developed a <b>MILP</b> model in <b>OR-Tools CP-SAT</b> and a <b>Plotly Dash</b> planning app for offshore support vessel (OSV) fleet and cargo planning, supporting fleet contracting decisions.",
+          "Contributed to <b>techno-economic analysis</b> and commercial de-risking of biofuel and low-carbon technologies: CAPEX/OPEX estimates, <b>P10/P50/P90</b> cost ranges, cash cost and <b>NPV/IRR</b> evaluation, supplier should-cost benchmarking.",
+          "Worked on truck-load consolidation for chemical shipments and completed a <b>MILP</b> prototype (<b>HiGHS</b>, <b>CP-SAT</b>) that plans within <b>0.6%</b> of the truck lower bound on synthetic benchmarks."
         ]
       },
-      "tech": [],
+      "tech": [
+        "Flask",
+        "MILP",
+        "OR-Tools CP-SAT",
+        "Plotly Dash",
+        "Techno-Economic Analysis",
+        "HiGHS"
+      ],
       "thumbnail": "/media/logos/shell.svg",
       "startDate": "2026-05",
       "endDate": "2026-12",
@@ -636,31 +706,31 @@
   "projects": [
     {
       "id": "proj_shell_hte",
-      "title": "HTE Catalyst Testing Digital Transformation Platform (DGD-2026)",
-      "context": "Shell Technology Centre | Innovation & Learning Solutions",
+      "title": "ILS Dashboard — HTE Catalyst Testing Data Platform",
+      "context": "Shell Technology Centre Bengaluru | Process Development",
       "description": "ILS",
       "tags": [
         "chemical",
         "full_stack",
-        "ai_ml",
         "product"
       ],
       "category": null,
       "bullets": {
         "1": [
-          "Engineered an integrated 5-step guided web platform (Run Plan → Reactor Logs → DHA Import → Online DHA Table → Master Plots) for an 8-reactor parallel catalyst testing skid."
+          "Local <b>Flask</b> + vanilla JS web app for an <b>8-reactor</b> high-throughput catalyst testing unit: offline <b>DHA</b> and online <b>GC</b> results, process data and the run plan are joined by time and reactor into yield, conversion and mass-balance tables, plots and a printable summary dashboard."
         ],
         "2": [
-          "Engineered an integrated 5-step guided web platform (Run Plan → Reactor Logs → DHA Import → Online DHA Table → Master Plots) for an 8-reactor parallel catalyst testing skid.",
-          "Automated batch processing of raw Detailed Hydrocarbon Analysis (DHA) GC reports, calculating RON, MON, TOS, and C1–C15 paraffin/aromatic family distributions."
+          "Local <b>Flask</b> + vanilla JS web app for an <b>8-reactor</b> high-throughput catalyst testing unit: offline <b>DHA</b> and online <b>GC</b> results, process data and the run plan are joined by time and reactor into yield, conversion and mass-balance tables, plots and a printable summary dashboard.",
+          "Three workflows (isomerization, reforming, internal-standard mass balance) reproduce the team&#39;s spreadsheet calculations, checked against the original workbooks by <b>81</b> automated <b>pytest</b> tests; missing inputs are shown as explicit errors, never as zeros."
         ],
         "3": [
-          "Engineered an integrated 5-step guided web platform (Run Plan → Reactor Logs → DHA Import → Online DHA Table → Master Plots) for an 8-reactor parallel catalyst testing skid.",
-          "Automated batch processing of raw Detailed Hydrocarbon Analysis (DHA) GC reports, calculating RON, MON, TOS, and C1–C15 paraffin/aromatic family distributions.",
-          "Automated elemental mass balance calculations and condition-based time-series segmentation, exporting 20-tab governed workbooks and reducing manual analysis turnaround by &gt;90%."
+          "Local <b>Flask</b> + vanilla JS web app for an <b>8-reactor</b> high-throughput catalyst testing unit: offline <b>DHA</b> and online <b>GC</b> results, process data and the run plan are joined by time and reactor into yield, conversion and mass-balance tables, plots and a printable summary dashboard.",
+          "Three workflows (isomerization, reforming, internal-standard mass balance) reproduce the team&#39;s spreadsheet calculations, checked against the original workbooks by <b>81</b> automated <b>pytest</b> tests; missing inputs are shown as explicit errors, never as zeros.",
+          "Estimated to cut daily data preparation from <b>90–120 min to 5–10 min</b> (about <b>29–42 h</b> a month per project lead); one-click Windows launcher with offline install, saved runs and run comparison."
         ]
       },
       "tech": [
+        "Flask",
         "HTML",
         "JavaScript",
         "Python",
@@ -693,15 +763,152 @@
       "demoUrl": null,
       "videoUrl": null,
       "modelUrl": null,
-      "startDate": null,
-      "endDate": null,
-      "updatedAt": "2026-10-28T10:02:23Z",
+      "startDate": "2026-07",
+      "endDate": "2026-12",
+      "updatedAt": "2026-12-14T12:00:00Z",
       "isNew": false,
       "status": "pending",
       "source": "vault",
       "featured": false,
       "hidden": false,
-      "vaultUpdatedAt": null
+      "vaultUpdatedAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "proj_shell_osv",
+      "title": "Offshore Support Vessel Fleet & Cargo Planning",
+      "context": "Shell | Supply chain optimisation (MILP, Plotly Dash)",
+      "description": null,
+      "tags": [
+        "ai_ml",
+        "full_stack",
+        "product"
+      ],
+      "category": null,
+      "bullets": {
+        "1": [
+          "Co-developed (team of two) a <b>MILP</b> model in <b>OR-Tools CP-SAT</b> that assigns grouped cargo loads to vessel trips, minimising vessels first and trips second, under deck-area, deadweight, delivery-deadline and daily sailing-hour constraints."
+        ],
+        "2": [
+          "Co-developed (team of two) a <b>MILP</b> model in <b>OR-Tools CP-SAT</b> that assigns grouped cargo loads to vessel trips, minimising vessels first and trips second, under deck-area, deadweight, delivery-deadline and daily sailing-hour constraints.",
+          "Built a <b>Plotly Dash</b> platform: exploratory dashboards on fleet, voyages, cargo and data quality; recommended plans from historical or uploaded demand; a route builder with stop-order optimisation; demand forecasts with scenario ranges."
+        ],
+        "3": [
+          "Co-developed (team of two) a <b>MILP</b> model in <b>OR-Tools CP-SAT</b> that assigns grouped cargo loads to vessel trips, minimising vessels first and trips second, under deck-area, deadweight, delivery-deadline and daily sailing-hour constraints.",
+          "Built a <b>Plotly Dash</b> platform: exploratory dashboards on fleet, voyages, cargo and data quality; recommended plans from historical or uploaded demand; a route builder with stop-order optimisation; demand forecasts with scenario ranges.",
+          "Cleaned and analysed historical voyage records to find cargo consolidation opportunities and to support fleet-mix and contracting decisions."
+        ]
+      },
+      "tech": [
+        "MILP",
+        "OR-Tools CP-SAT",
+        "Plotly Dash"
+      ],
+      "github": null,
+      "plannedRepo": null,
+      "thumbnail": null,
+      "images": [],
+      "demoUrl": null,
+      "videoUrl": null,
+      "modelUrl": null,
+      "startDate": "2026-07",
+      "endDate": "2026-12",
+      "updatedAt": "2026-12-14T12:00:00Z",
+      "isNew": true,
+      "status": "pending",
+      "source": "inbox",
+      "featured": false,
+      "hidden": false,
+      "vaultUpdatedAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "proj_shell_tea",
+      "title": "Techno-Economic Analysis & Commercial De-risking of Low-Carbon Technologies",
+      "context": "Shell | Process Development, financial analysis",
+      "description": null,
+      "tags": [
+        "finance",
+        "chemical",
+        "quant"
+      ],
+      "category": null,
+      "bullets": {
+        "1": [
+          "Contributed to <b>techno-economic analysis</b> of biofuel and low-carbon opportunities, linking material and energy balances to <b>CAPEX</b>, <b>OPEX</b>, product cash cost and project <b>NPV/IRR</b>."
+        ],
+        "2": [
+          "Contributed to <b>techno-economic analysis</b> of biofuel and low-carbon opportunities, linking material and energy balances to <b>CAPEX</b>, <b>OPEX</b>, product cash cost and project <b>NPV/IRR</b>.",
+          "Worked with probabilistic capital cost estimates (<b>P10/P50/P90</b>), AACE Class 5–1 estimate maturity, capacity scaling and cost-index normalisation."
+        ],
+        "3": [
+          "Contributed to <b>techno-economic analysis</b> of biofuel and low-carbon opportunities, linking material and energy balances to <b>CAPEX</b>, <b>OPEX</b>, product cash cost and project <b>NPV/IRR</b>.",
+          "Worked with probabilistic capital cost estimates (<b>P10/P50/P90</b>), AACE Class 5–1 estimate maturity, capacity scaling and cost-index normalisation.",
+          "Supported supplier evaluation and commercial pricing with limited financial data through benchmarking and engineering should-cost models, and mapped value-chain risks and de-risking options for low-carbon technologies."
+        ]
+      },
+      "tech": [
+        "Techno-Economic Analysis"
+      ],
+      "github": null,
+      "plannedRepo": null,
+      "thumbnail": null,
+      "images": [],
+      "demoUrl": null,
+      "videoUrl": null,
+      "modelUrl": null,
+      "startDate": "2026-07",
+      "endDate": "2026-12",
+      "updatedAt": "2026-12-14T12:00:00Z",
+      "isNew": true,
+      "status": "pending",
+      "source": "inbox",
+      "featured": false,
+      "hidden": false,
+      "vaultUpdatedAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "proj_shell_shipment",
+      "title": "Truck-Load Consolidation Optimiser",
+      "context": "Shell | Logistics optimisation (prototype, synthetic data)",
+      "description": null,
+      "tags": [
+        "quant",
+        "sde"
+      ],
+      "category": null,
+      "bullets": {
+        "1": [
+          "Two-phase optimiser that loads each lane&#39;s daily orders onto the fewest trucks (pallet, weight, SKU-count, colour and dangerous-goods limits), then fills light trucks with additional orders by destination preference and origin stock."
+        ],
+        "2": [
+          "Two-phase optimiser that loads each lane&#39;s daily orders onto the fewest trucks (pallet, weight, SKU-count, colour and dangerous-goods limits), then fills light trucks with additional orders by destination preference and origin stock.",
+          "Best-fit-decreasing heuristic with large-neighbourhood search warm-starts <b>HiGHS</b> and <b>OR-Tools CP-SAT</b> models with symmetry breaking and lower-bound cuts; lanes are solved in parallel and every plan is checked by an independent verifier."
+        ],
+        "3": [
+          "Two-phase optimiser that loads each lane&#39;s daily orders onto the fewest trucks (pallet, weight, SKU-count, colour and dangerous-goods limits), then fills light trucks with additional orders by destination preference and origin stock.",
+          "Best-fit-decreasing heuristic with large-neighbourhood search warm-starts <b>HiGHS</b> and <b>OR-Tools CP-SAT</b> models with symmetry breaking and lower-bound cuts; lanes are solved in parallel and every plan is checked by an independent verifier.",
+          "On synthetic instances of the real size the MILP lands within <b>0.6%</b> of the lower bound (heuristic alone 3.4%), and the heuristic plans a <b>960-lane</b> day in about <b>1 s</b> of CPU per origin."
+        ]
+      },
+      "tech": [
+        "HiGHS",
+        "OR-Tools CP-SAT"
+      ],
+      "github": null,
+      "plannedRepo": null,
+      "thumbnail": null,
+      "images": [],
+      "demoUrl": null,
+      "videoUrl": null,
+      "modelUrl": null,
+      "startDate": "2026-07",
+      "endDate": "2026-12",
+      "updatedAt": "2026-12-14T12:00:00Z",
+      "isNew": true,
+      "status": "pending",
+      "source": "inbox",
+      "featured": false,
+      "hidden": false,
+      "vaultUpdatedAt": "2026-12-14T12:00:00Z"
     },
     {
       "id": "proj_advanced_rag",
