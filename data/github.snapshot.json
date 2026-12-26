@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T11:38:11.818Z",
+  "fetchedAt": "2026-12-26T10:14:56.378Z",
   "user": {
     "login": "DEBANJAN-KAKATI",
     "name": null,
@@ -24,10 +24,10 @@
       "primaryLanguage": "JavaScript",
       "languages": {
         "JavaScript": 690229,
-        "HTML": 8475,
+        "HTML": 9453,
         "CSS": 7987
       },
-      "pushedAt": "2026-12-14T11:37:47Z",
+      "pushedAt": "2026-12-25T10:45:32Z",
       "createdAt": "2026-10-31T20:05:00Z",
       "readmeExcerpt": "An interactive Windows 11-style desktop that works as my portfolio. Open apps, browse projects in File Explorer, check my skills in Task Manager, or type commands into Command Prompt.",
       "socialImage": null,
@@ -415,43 +415,8 @@
     }
   ],
   "contributions": {
-    "total": 25,
+    "total": 28,
     "days": [
-      {
-        "date": "2025-12-14",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-15",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-16",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-17",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-18",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-19",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-20",
-        "count": 0,
-        "level": 0
-      },
       {
         "date": "2025-12-21",
         "count": 0,
@@ -1550,7 +1515,7 @@
       {
         "date": "2026-07-28",
         "count": 1,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-07-29",
@@ -1560,7 +1525,7 @@
       {
         "date": "2026-07-30",
         "count": 1,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-07-31",
@@ -1610,7 +1575,7 @@
       {
         "date": "2026-08-09",
         "count": 1,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-08-10",
@@ -1620,7 +1585,7 @@
       {
         "date": "2026-08-11",
         "count": 1,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-08-12",
@@ -1735,7 +1700,7 @@
       {
         "date": "2026-09-03",
         "count": 1,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-09-04",
@@ -1780,7 +1745,7 @@
       {
         "date": "2026-09-12",
         "count": 1,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-09-13",
@@ -1860,7 +1825,7 @@
       {
         "date": "2026-09-28",
         "count": 1,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-09-29",
@@ -1900,12 +1865,12 @@
       {
         "date": "2026-10-06",
         "count": 2,
-        "level": 3
+        "level": 2
       },
       {
         "date": "2026-10-07",
         "count": 1,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-10-08",
@@ -1955,7 +1920,7 @@
       {
         "date": "2026-10-17",
         "count": 2,
-        "level": 3
+        "level": 2
       },
       {
         "date": "2026-10-18",
@@ -1965,7 +1930,7 @@
       {
         "date": "2026-10-19",
         "count": 1,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-10-20",
@@ -2005,12 +1970,12 @@
       {
         "date": "2026-10-27",
         "count": 3,
-        "level": 4
+        "level": 2
       },
       {
         "date": "2026-10-28",
         "count": 2,
-        "level": 3
+        "level": 2
       },
       {
         "date": "2026-10-29",
@@ -2025,7 +1990,7 @@
       {
         "date": "2026-10-31",
         "count": 1,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-11-01",
@@ -2055,7 +2020,7 @@
       {
         "date": "2026-11-06",
         "count": 2,
-        "level": 3
+        "level": 2
       },
       {
         "date": "2026-11-07",
@@ -2120,7 +2085,7 @@
       {
         "date": "2026-11-19",
         "count": 1,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-11-20",
@@ -2244,8 +2209,68 @@
       },
       {
         "date": "2026-12-14",
-        "count": 3,
+        "count": 6,
         "level": 4
+      },
+      {
+        "date": "2026-12-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-26",
+        "count": 0,
+        "level": 0
       }
     ]
   }
