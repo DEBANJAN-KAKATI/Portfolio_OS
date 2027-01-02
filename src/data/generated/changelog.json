@@ -1,6 +1,29 @@
 {
   "entries": [
     {
+      "id": "sync_20270102103401",
+      "date": "2027-01-02T10:34:01.015Z",
+      "title": "Sync: 2 updated",
+      "added": [],
+      "updated": [
+        {
+          "id": "proj_gh_jstmyrb",
+          "title": "jstMyRB — AI Career OS",
+          "section": "projects"
+        },
+        {
+          "id": "proj_gh_portfolio_os",
+          "title": "Portfolio OS",
+          "section": "projects"
+        }
+      ],
+      "removed": [],
+      "sources": [
+        "vault",
+        "github"
+      ]
+    },
+    {
       "id": "sync_20261214113811",
       "date": "2026-12-14T11:38:11.827Z",
       "title": "Sync: 1 updated",
